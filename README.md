@@ -1,2 +1,16 @@
-# Decision_Tree
-This project implements a Decision Tree Classifier using the Iris dataset with Scikit-learn. It includes data visualization, outlier detection, model training, prediction, and evaluation using accuracy score, confusion matrix, and classification report. GridSearchCV is used for post pruning and hyperparameter tuning.
+# Decision Tree Classifier
+
+## Overview
+This project implements a Decision Tree Classifier using the Iris dataset with Scikit-learn.
+
+## Features
+- Data visualization and outlier detection  
+- Decision Tree model training  
+- Model evaluation using confusion matrix, classification report, and accuracy score  
+- Post pruning using GridSearchCV  
+
+## Information Gain
+G(S,A)=H(S)−∑v∈Values(A) |Sv|H(Sv)/|S|
+
+## Technologies Used
+Python, NumPy, Pandas, Matplotlib, and Scikit-learn.
